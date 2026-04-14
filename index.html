@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edge Meter Corp — Three Things at Once</title>
+  <meta name="description" content="Every electricity payment processed through an EMC meter simultaneously settles a financial obligation, generates a structured credit record, and creates a data asset.">
+  <link rel="stylesheet" href="css/style.css"><link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav nav--dark">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><img src="images/logo.png" alt="Edge Meter Corp"></a>
+    <div class="nav__links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="approach.html">Our Approach</a>
+      <a href="insights.html">Insights</a>
+      <a href="contact.html" class="nav__cta">Get in touch</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__inner">
+    <p class="eyebrow fade-up" style="margin-bottom:20px;">Three Things at Once</p>
+    <h1 class="hero__headline fade-up">Turning energy consumption<br>into <em>financial infrastructure.</em></h1>
+    <p class="hero__sub fade-up">Every electricity payment processed through an EMC meter simultaneously settles a financial obligation, generates a structured credit record, and creates a data asset. That is not a product feature &mdash; it is the founding premise of the company.</p>
+    <a href="contact.html" class="btn--ghost-light fade-up">Start the conversation <svg viewBox="0 0 14 14"><path d="M1 7h12M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <!-- Abstract network SVG -->
+  <svg class="hero__graphic" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#B8943F" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#B8943F" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="200" cy="200" r="80" fill="url(#glow)">
+      <animate attributeName="r" values="80;88;80" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="200" r="6" fill="#B8943F" opacity="0.9">
+      <animate attributeName="r" values="6;7;6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <g stroke="#B8943F" stroke-width="0.5" opacity="0.25">
+      <line x1="200" y1="200" x2="100" y2="80"/><circle cx="100" cy="80" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="320" y2="100"/><circle cx="320" cy="100" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="340" y2="240"/><circle cx="340" cy="240" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="280" y2="340"/><circle cx="280" cy="340" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="120" y2="320"/><circle cx="120" cy="320" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="70" y2="200"/><circle cx="70" cy="200" r="3" fill="#B8943F"/>
+    </g>
+  </svg>
+</section>
+
+<!-- THESIS STRIP -->
+<div class="thesis">
+  <div class="container">
+    <p class="thesis__text fade-up">&ldquo;The electricity meter has always been more than a billing device. At every connection point, in every market, it sits at the intersection of energy consumption, financial settlement, and behavioural evidence of creditworthiness.&rdquo;</p>
+  </div>
+</div>
+
+<!-- WHAT EMC DOES — 4 PILLARS -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow fade-up" style="margin-bottom:12px;">What EMC Does</p>
+    <h2 class="section__title fade-up">Four capabilities.<br>One device.</h2>
+    <p class="section__sub fade-up">Conventional metering infrastructure has captured only energy consumption for over a century &mdash; discarding the financial event and rendering the behavioural record invisible to every institution that could act on it.</p>
+    <div class="pillars fade-up">
+      <div class="pillar pillar--utility">
+        <h3 class="pillar__title">Utility Metering</h3>
+        <p class="pillar__body">AMI-grade accuracy. Edge-computed tamper detection. Remote switching. OTA firmware. No cloud dependency for critical operations.</p>
+      </div>
+      <div class="pillar pillar--payment">
+        <h3 class="pillar__title">Payment Terminal</h3>
+        <p class="pillar__body">Direct bank-to-device settlement. Supports existing mobile money and bank payment rails. Removes delivery failure points from the payment chain without displacing existing rails.</p>
+      </div>
+      <div class="pillar pillar--data">
+        <h3 class="pillar__title">AI Data Platform</h3>
+        <p class="pillar__body">JSON-over-MQTTS. Every meter event is a structured data asset &mdash; natively compatible with ML pipelines, time-series databases, and stream processors. No middleware.</p>
+      </div>
+      <div class="pillar pillar--identity">
+        <h3 class="pillar__title">Financial Identity</h3>
+        <p class="pillar__body">Every consistent payment builds a credit record that no bank currently captures. EMC creates it as a byproduct of metering. Two years of payment data becomes a credit history.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section class="section section--alt">
+  <div class="container">
+    <p class="eyebrow fade-up" style="margin-bottom:12px;">Technical Specifications</p>
+    <h2 class="section__title fade-up">Built to last.</h2>
+    <div class="fade-up" style="overflow-x:auto;">
+      <table class="specs-table">
+        <thead><tr><th>Specification</th><th>Value</th><th>Standard / Note</th></tr></thead>
+        <tbody>
+          <tr><td>Accuracy</td><td>&plusmn;0.5% active energy</td><td>ANSI C12.20 Class 0.5</td></tr>
+          <tr><td>Connectivity</td><td>Wi-Fi mesh + BLE; cellular H2 2026</td><td>IEEE 802.11 b/g/n</td></tr>
+          <tr><td>IoT Protocol</td><td>MQTTS (MQTT over TLS 1.2+)</td><td>No lock-in</td></tr>
+          <tr><td>Field Life</td><td>10-year rated; 30,000 relay cycles</td><td>Rated</td></tr>
+          <tr><td>Enclosure</td><td>IP68</td><td>IEC 60529</td></tr>
+          <tr><td>RF Compliance</td><td>FCC Part 15</td><td>U.S. certified</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="cta-band__title fade-up">A specific problem deserves<br><em>a specific solution.</em></h2>
+    <a href="contact.html" class="btn--ghost-light fade-up">Start the conversation <svg viewBox="0 0 14 14"><path d="M1 7h12M8 3l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <div class="footer__logo"><img src="images/logo.png" alt="Edge Meter Corp"><span class="footer__logo-text">Edge Meter Corp</span></div>
+      <p class="footer__tagline">Turning energy consumption into financial infrastructure.</p>
+    </div>
+    <div>
+      <p class="footer__head">Company</p>
+      <ul class="footer__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head">Capabilities</p>
+      <ul class="footer__links">
+        <li><a href="insights/utility-metering.html">Utility Metering</a></li>
+        <li><a href="insights/payment-terminal.html">Payment Terminal</a></li>
+        <li><a href="insights/ai-data-platform.html">AI Data Platform</a></li>
+        <li><a href="insights/financial-identity.html">Financial Identity</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head">Contact</p>
+      <ul class="footer__links">
+        <li><a href="mailto:info@edgemetercorp.com">info@edgemetercorp.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__copy">&copy; 2026 Edge Meter Corp. All rights reserved.</p>
+    <p class="footer__addr">2251 N. Rampart Blvd #128, Las Vegas, NV 89128</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
